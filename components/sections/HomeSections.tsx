@@ -139,7 +139,7 @@ export function TestimonialsSection({ data }: { data: TestimonialsData }) {
               transition={{ duration: 0.5, delay: i * 0.12 }}
               className="bg-white rounded-2xl p-7 border border-warm-mid shadow-sm hover:shadow-lg hover:border-saffron/20 transition-all"
             >
-              <div className="text-3xl mb-4 opacity-50">"</div>
+              <div className="text-3xl mb-4 opacity-50">&ldquo;</div>
               <p className="text-text-mid text-sm leading-relaxed mb-6 font-crimson text-[15px] italic">
                 {t.text}
               </p>
@@ -383,7 +383,7 @@ export function DonateSection({ data }: { data: DonateData }) {
             {/* Description with Sacred Quote */}
             <div className="mb-6 p-4 bg-white/5 rounded-lg border-l-4 border-amber-400">
               <p className="text-white/90 text-sm italic mb-1">
-                "न हि कल्याणकृत् कश्चिद् दुर्गतिं तात गच्छति"
+                &ldquo;न हि कल्याणकृत् कश्चिद् दुर्गतिं तात गच्छति&rdquo;
               </p>
               <p className="text-white/60 text-xs">— One who does good never meets with misfortune</p>
             </div>

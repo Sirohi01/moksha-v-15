@@ -112,7 +112,7 @@ export default function DonatePage() {
             {/* Impact Info */}
             <div className="flex flex-col gap-5">
               <div className="bg-white rounded-2xl border border-warm-mid p-7 shadow-sm">
-                <h3 className="font-playfair text-xl font-semibold text-charcoal mb-4">Your Donation's Impact</h3>
+                <h3 className="font-playfair text-xl font-semibold text-charcoal mb-4">Your Donation&apos;s Impact</h3>
                 <div className="flex flex-col gap-3">
                   {impact.map((item, i) => (
                     <div key={i} className="flex items-center gap-4 py-3 border-b border-warm-mid last:border-0">

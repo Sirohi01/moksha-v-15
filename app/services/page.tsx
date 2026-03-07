@@ -46,7 +46,7 @@ export default function ServicesPage() {
                   <h2 className="font-playfair text-3xl font-semibold text-charcoal mb-4">{service.title}</h2>
                   <p className="text-text-mid leading-relaxed mb-6">{service.fullDesc}</p>
                   <div>
-                    <h4 className="font-semibold text-charcoal text-sm mb-3 tracking-wide">What's Included:</h4>
+                    <h4 className="font-semibold text-charcoal text-sm mb-3 tracking-wide">What&apos;s Included:</h4>
                     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                       {service.includes.map((item, j) => (
                         <li key={j} className="flex items-center gap-2 text-sm text-text-mid">

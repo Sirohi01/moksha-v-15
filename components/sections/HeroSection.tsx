@@ -202,8 +202,8 @@ export default function HeroSection({ data }: HeroProps) {
               className="mb-6 p-4 bg-amber-50/50 rounded-lg border-l-4 border-amber-500"
             >
               <p className="text-stone-700 text-sm italic font-medium">
-                "यथा नद्यः स्यन्दमानाः समुद्रेऽस्तं गच्छन्ति नामरूपे विहाय । 
-                तथा विद्वान् नामरूपाद्विमुक्तः परात्परं पुरुषमुपैति दिव्यम् ॥"
+                &ldquo;यथा नद्यः स्यन्दमानाः समुद्रेऽस्तं गच्छन्ति नामरूपे विहाय । 
+                तथा विद्वान् नामरूपाद्विमुक्तः परात्परं पुरुषमुपैति दिव्यम् ॥&rdquo;
               </p>
               <p className="text-stone-500 text-xs mt-1">
                 — As rivers flow into the ocean, losing their name and form, 
