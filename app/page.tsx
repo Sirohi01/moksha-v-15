@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import homeData from "@/content/home.json";
+import homeDataRaw from "@/content/home.json";
 import siteData from "@/content/site.json";
 import HeroSection from "@/components/sections/HeroSection";
 import MissionSection from "@/components/sections/MissionSection";
@@ -12,6 +12,9 @@ import {
   VolunteerSection,
   DonateSection,
 } from "@/components/sections/HomeSections";
+import type { HomeData } from "@/types/home";
+
+const homeData = homeDataRaw as HomeData;
 
 export const metadata: Metadata = {
   title: siteData.seo.defaultTitle,
