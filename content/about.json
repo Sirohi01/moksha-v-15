@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "badge": "About Moksha Seva",
+    "title": "We Give Every Soul a Dignified Farewell",
+    "subtitle": "Founded in 2010, Moksha Seva has been at the forefront of humanitarian service — ensuring that unclaimed and abandoned bodies receive respectful Hindu Antim Sanskar rituals.",
+    "image": "/images/image1.jpg"
+  },
+  "story": {
+    "title": "Our Story",
+    "paragraphs": [
+      "Moksha Seva was born from a simple but profound observation — that thousands of unclaimed bodies in India depart without any last rites, without dignity, and without anyone to mourn them.",
+      "In 2010, our founder Pt. Ramesh Tiwari witnessed an unclaimed body being disposed without any ritual at a government mortuary in Varanasi. Moved by this, he gathered a small group of like-minded individuals and began performing Antim Sanskar for such individuals.",
+      "Over the years, what started as a small group of volunteers in Varanasi has grown into an organized NGO with operations across 24 cities, 800+ volunteers, and over 5,200 dignified funerals performed.",
+      "Today, Moksha Seva is recognized by state governments, police departments, and healthcare institutions as a trusted partner in ensuring dignified last rites for the unidentified and abandoned."
+    ]
+  },
+  "founder": {
+    "name": "Pt. Ramesh Tiwari",
+    "title": "Founder & Chief Seva Officer",
+    "bio": "A former Sanskrit scholar and humanitarian, Pt. Ramesh Tiwari dedicated his life to ensuring every soul receives moksha. With 25+ years of experience in ritual practices, he established Moksha Seva in 2010.",
+    "image": "/images/image2.jpg"
+  },
+  "team": [
+    {
+      "name": "Anita Desai",
+      "role": "Operations Director",
+      "image": "/images/image3.png"
+    },
+    {
+      "name": "Dr. Suresh Pandey",
+      "role": "Medical Coordination Head",
+      "image": "/images/image111.png"
+    },
+    {
+      "name": "Kavita Sharma",
+      "role": "Volunteer Coordinator",
+      "image": "/images/image222.png"
+    },
+    {
+      "name": "Rajiv Mehta",
+      "role": "Legal & Authority Liaison",
+      "image": "/images/image1.jpg"
+    }
+  ],
+  "values": [
+    {
+      "icon": "🪔",
+      "title": "Dignity (Maryada)",
+      "description": "Every soul deserves to be treated with the highest respect and reverence, regardless of identity or background."
+    },
+    {
+      "icon": "🕊️",
+      "title": "Compassion (Karuna)",
+      "description": "We approach every case with deep empathy, understanding the profound emotional and spiritual significance of death."
+    },
+    {
+      "icon": "⚖️",
+      "title": "Equality (Samanta)",
+      "description": "No discrimination based on caste, religion, or social status. Every departed soul receives equal care."
+    },
+    {
+      "icon": "🤝",
+      "title": "Service (Seva)",
+      "description": "True seva asks nothing in return. We serve out of love for humanity and devotion to dharma."
+    }
+  ],
+  "registrations": [
+    "Registered under Societies Registration Act 1860",
+    "80G Tax Exemption Certificate",
+    "FCRA Registration (Foreign Contribution)",
+    "ISO 9001:2015 Certified Organization",
+    "Recognized by UP State Government"
+  ]
+}

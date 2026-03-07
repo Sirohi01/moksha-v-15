@@ -1,0 +1,35 @@
+{
+  "hero": {
+    "badge": "Gallery",
+    "title": "Moments of Seva",
+    "subtitle": "Glimpses of our work, our volunteers, and the impact of our mission."
+  },
+  "categories": ["All", "Volunteers", "Ceremonies", "Community", "Training", "Events"],
+  "images": [
+    { "id": 1, "src": "/images/image1.jpg", "alt": "Volunteers working together", "category": "Volunteers", "width": 800, "height": 600 },
+    { "id": 2, "src": "/images/image2.jpg", "alt": "Spiritual ceremony preparation", "category": "Ceremonies", "width": 800, "height": 600 },
+    { "id": 3, "src": "/images/image3.png", "alt": "Community volunteers", "category": "Community", "width": 800, "height": 600 },
+    { "id": 4, "src": "/images/image111.png", "alt": "Team coordination meeting", "category": "Training", "width": 800, "height": 600 },
+    { "id": 5, "src": "/images/image222.png", "alt": "Field seva work", "category": "Volunteers", "width": 800, "height": 600 },
+    { "id": 6, "src": "/images/image1.jpg", "alt": "Volunteer training session", "category": "Training", "width": 800, "height": 600 },
+    { "id": 7, "src": "/images/image2.jpg", "alt": "Community awareness event", "category": "Events", "width": 800, "height": 600 },
+    { "id": 8, "src": "/images/image3.png", "alt": "Social work in community", "category": "Community", "width": 800, "height": 600 },
+    { "id": 9, "src": "/images/image111.png", "alt": "Volunteer coordination", "category": "Volunteers", "width": 800, "height": 600 }
+  ],
+  "videos": [
+    {
+      "id": 1,
+      "title": "Our Story — Moksha Seva Documentary",
+      "thumbnail": "/images/image222.png",
+      "youtubeId": "dQw4w9WgXcQ",
+      "duration": "12:34"
+    },
+    {
+      "id": 2,
+      "title": "Volunteer Training Program Overview",
+      "thumbnail": "/images/image1.jpg",
+      "youtubeId": "dQw4w9WgXcQ",
+      "duration": "8:15"
+    }
+  ]
+}

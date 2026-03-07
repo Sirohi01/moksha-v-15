@@ -1,0 +1,191 @@
+{
+  "hero": {
+    "badge": "Antim Sanskar Seva Since 2010",
+    "headline": "Dignity in Departure.",
+    "headlineAccent": "Respect for Every Soul.",
+    "subtext": "Moksha Seva ensures that every unclaimed or abandoned body receives dignified Hindu last rites. Because every soul — regardless of identity — deserves a respectful farewell.",
+    "cta": [
+      { "label": "Become a Volunteer", "href": "/volunteer", "type": "primary" },
+      { "label": "Donate Now", "href": "/donate", "type": "secondary" }
+    ],
+    "image": "/images/image1.jpg",
+    "stats": [
+      { "value": "5,200+", "label": "Souls Served" },
+      { "value": "800+", "label": "Volunteers" },
+      { "value": "24+", "label": "Cities" }
+    ]
+  },
+  "mission": {
+    "badge": "Our Mission",
+    "title": "No Soul Should Depart Without Dignity",
+    "description": "In India, thousands of unclaimed bodies go without proper last rites every year. Moksha Seva steps in to ensure that no soul — regardless of identity, religion, or social standing — departs without the dignity and respect they deserve.\n\nOur trained volunteers coordinate with authorities, perform traditional Hindu Antim Sanskar rituals, and ensure a peaceful, respectful farewell for every individual.",
+    "quote": "\"मृत्यु के बाद भी हर आत्मा का सम्मान होना चाहिए।\" — Every soul deserves respect even after death.",
+    "image": "/images/image2.jpg",
+    "values": [
+      { "icon": "🪔", "title": "Dignity", "desc": "Respectful rites for every soul" },
+      { "icon": "🤝", "title": "Compassion", "desc": "Care without discrimination" },
+      { "icon": "🕊️", "title": "Peace", "desc": "Ensuring moksha for departed souls" }
+    ]
+  },
+  "services": {
+    "badge": "What We Do",
+    "title": "Complete Antim Sanskar Services",
+    "subtitle": "We provide end-to-end funeral services ensuring every soul receives proper Hindu last rites.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Funeral Services",
+        "description": "Complete Hindu Antim Sanskar rituals performed by trained priests with full respect and tradition.",
+        "color": "saffron"
+      },
+      {
+        "icon": "🪷",
+        "title": "Ritual Materials",
+        "description": "We arrange all necessary items — flowers, wood, ghee, cloth — for a dignified cremation ceremony.",
+        "color": "gold"
+      },
+      {
+        "icon": "📋",
+        "title": "Authority Coordination",
+        "description": "We liaise with police, hospitals, and government bodies to handle all legal formalities efficiently.",
+        "color": "charcoal"
+      },
+      {
+        "icon": "👥",
+        "title": "Volunteer Support",
+        "description": "A network of 800+ dedicated volunteers available round the clock across 24+ cities.",
+        "color": "saffron"
+      }
+    ]
+  },
+  "howItWorks": {
+    "badge": "The Process",
+    "title": "How We Help",
+    "subtitle": "A compassionate, efficient process to ensure dignified last rites.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Body Reported",
+        "description": "An unclaimed or abandoned body is reported to us by authorities, hospitals, or community members."
+      },
+      {
+        "number": "02",
+        "title": "Identification Attempt",
+        "description": "We work with authorities to identify the deceased and attempt to contact their family members."
+      },
+      {
+        "number": "03",
+        "title": "Ritual Preparation",
+        "description": "Our team arranges all materials and engages a trained priest for performing traditional Hindu rites."
+      },
+      {
+        "number": "04",
+        "title": "Respectful Cremation",
+        "description": "The Antim Sanskar is performed with full dignity, followed by post-cremation rites and prayers."
+      }
+    ]
+  },
+  "impact": {
+    "badge": "Our Impact",
+    "title": "Numbers That Reflect Our Seva",
+    "subtitle": "Every number represents a soul who departed with dignity because of your support.",
+    "stats": [
+      { "value": 5200, "suffix": "+", "label": "Funerals Performed", "icon": "🔥" },
+      { "value": 800, "suffix": "+", "label": "Active Volunteers", "icon": "🤝" },
+      { "value": 24, "suffix": "+", "label": "Cities Served", "icon": "🏙️" },
+      { "value": 3200, "suffix": "+", "label": "Families Helped", "icon": "🏠" }
+    ]
+  },
+  "gallery": {
+    "badge": "Gallery",
+    "title": "Moments of Seva",
+    "subtitle": "Glimpses of our work, our volunteers, and the communities we serve.",
+    "images": [
+      {
+        "id": 1,
+        "src": "/images/image1.jpg",
+        "alt": "Volunteers performing seva",
+        "category": "volunteers"
+      },
+      {
+        "id": 2,
+        "src": "/images/image2.jpg",
+        "alt": "Spiritual ceremony",
+        "category": "ceremonies"
+      },
+      {
+        "id": 3,
+        "src": "/images/image3.png",
+        "alt": "Community gathering",
+        "category": "community"
+      },
+      {
+        "id": 4,
+        "src": "/images/image111.png",
+        "alt": "Volunteer training",
+        "category": "volunteers"
+      },
+      {
+        "id": 5,
+        "src": "/images/image222.png",
+        "alt": "Team coordination",
+        "category": "community"
+      },
+      {
+        "id": 6,
+        "src": "/images/image1.jpg",
+        "alt": "Social work",
+        "category": "community"
+      }
+    ]
+  },
+  "volunteer": {
+    "badge": "Join Us",
+    "title": "Be the Reason Someone Departs with Dignity",
+    "description": "Volunteering with Moksha Seva is one of the most meaningful acts of seva you can perform. No special skills required — just compassion and willingness to serve.",
+    "benefits": [
+      "Be part of a noble humanitarian mission",
+      "Receive training in ritual coordination",
+      "Work with government and hospital authorities",
+      "Make a lasting spiritual impact"
+    ],
+    "cta": { "label": "Volunteer Today", "href": "/volunteer" },
+    "image": "/images/image3.png"
+  },
+  "donate": {
+    "badge": "Support Us",
+    "title": "Your Donation Gives Dignity",
+    "description": "Every contribution — large or small — directly funds the dignified last rites of an unclaimed soul. Your daan is one of the highest forms of karma.",
+    "tiers": [
+      { "amount": 500, "label": "Ritual Materials", "desc": "Covers basic ritual items for one ceremony" },
+      { "amount": 1500, "label": "Full Ceremony", "desc": "Funds a complete Antim Sanskar ceremony" },
+      { "amount": 5000, "label": "Monthly Support", "desc": "Supports our team for an entire month" }
+    ],
+    "cta": { "label": "Donate Now", "href": "/donate" },
+    "taxInfo": "Moksha Seva is registered under 80G. Your donation is tax-deductible."
+  },
+  "testimonials": {
+    "badge": "Voices",
+    "title": "What People Say",
+    "items": [
+      {
+        "text": "Moksha Seva did what we couldn't — they gave my uncle's unclaimed body the last rites our family couldn't provide in time. We are eternally grateful.",
+        "name": "Ravi Sharma",
+        "location": "Varanasi",
+        "avatar": "RS"
+      },
+      {
+        "text": "Volunteering with Moksha Seva changed my perspective on life and death. The seva we perform here is unmatched in spiritual significance.",
+        "name": "Priya Nair",
+        "location": "Volunteer, Pune",
+        "avatar": "PN"
+      },
+      {
+        "text": "As a police officer, I've seen how Moksha Seva coordinates seamlessly with authorities. They are professionals with genuine compassion.",
+        "name": "Inspector Gupta",
+        "location": "Allahabad Police",
+        "avatar": "IG"
+      }
+    ]
+  }
+}

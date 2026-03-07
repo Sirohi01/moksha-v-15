@@ -1,0 +1,47 @@
+{
+  "hero": {
+    "badge": "Our Impact",
+    "title": "Every Number is a Soul Served",
+    "subtitle": "Since 2010, Moksha Seva has created measurable, meaningful impact across India."
+  },
+  "stats": [
+    { "value": 5200, "suffix": "+", "label": "Funerals Performed", "icon": "🔥", "description": "Dignified Antim Sanskar performed since 2010" },
+    { "value": 800, "suffix": "+", "label": "Active Volunteers", "icon": "🤝", "description": "Dedicated volunteers across all cities" },
+    { "value": 24, "suffix": "+", "label": "Cities Covered", "icon": "🏙️", "description": "Active operations across Uttar Pradesh and neighboring states" },
+    { "value": 3200, "suffix": "+", "label": "Families Helped", "icon": "🏠", "description": "Families reunited with or informed about their loved ones" },
+    { "value": 150, "suffix": "+", "label": "Government Partners", "icon": "🏛️", "description": "Police stations, hospitals, and municipal bodies we work with" },
+    { "value": 98, "suffix": "%", "label": "Satisfaction Rate", "icon": "⭐", "description": "From families and authorities who work with us" }
+  ],
+  "yearlyData": [
+    { "year": "2010", "funerals": 48 },
+    { "year": "2012", "funerals": 142 },
+    { "year": "2014", "funerals": 320 },
+    { "year": "2016", "funerals": 580 },
+    { "year": "2018", "funerals": 820 },
+    { "year": "2020", "funerals": 940 },
+    { "year": "2022", "funerals": 1100 },
+    { "year": "2024", "funerals": 1250 }
+  ],
+  "stories": [
+    {
+      "title": "A Railway Worker in Mathura",
+      "description": "A 65-year-old unidentified man was found near Mathura railway station. Our team performed complete Antim Sanskar within 8 hours of being notified. Three weeks later, his family from Rajasthan identified him through our social media post.",
+      "year": "2023"
+    },
+    {
+      "title": "Flood Victim in Prayagraj",
+      "description": "During the 2023 Yamuna floods, 14 unidentified bodies were recovered. Moksha Seva coordinated with Prayagraj administration to perform last rites for all 14 within 48 hours, ensuring no soul was left without dignity.",
+      "year": "2023"
+    },
+    {
+      "title": "Hospital Patient in Lucknow",
+      "description": "A woman admitted to KGMU Lucknow passed away without family. The hospital contacted us and within 6 hours, our volunteer team ensured she received complete Antim Sanskar with full traditional rites.",
+      "year": "2024"
+    }
+  ],
+  "annualReport": {
+    "title": "Annual Impact Report 2023-24",
+    "available": true,
+    "downloadLink": "/reports/moksha-seva-impact-2024.pdf"
+  }
+}

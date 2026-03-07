@@ -1,0 +1,85 @@
+{
+  "hero": {
+    "badge": "FAQ",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Find answers to common questions about our work, volunteering, and donations."
+  },
+  "categories": [
+    {
+      "label": "About Our Work",
+      "faqs": [
+        {
+          "question": "What is Antim Sanskar and why is it important?",
+          "answer": "Antim Sanskar (also called Antyesti) is the final of the 16 Hindu samskaras (life rites). It is the funeral ceremony that helps the departed soul attain moksha (liberation). According to Hindu belief, improper or absent last rites can cause the soul to remain earth-bound. We ensure every soul gets this sacred rite."
+        },
+        {
+          "question": "Who does Moksha Seva serve?",
+          "answer": "We serve unclaimed, unidentified, or abandoned bodies — typically those found by police, hospitals, railways, or on the streets. We do not discriminate based on religion, caste, or background. Our primary focus is Hindu Antim Sanskar, but we coordinate appropriate rites for individuals of all faiths."
+        },
+        {
+          "question": "How are you notified about unclaimed bodies?",
+          "answer": "We receive notifications from police stations, government hospitals, mortuaries, railway departments, and community members. We have established MoUs with several state police departments for direct case referrals."
+        },
+        {
+          "question": "Do you try to find the family of the deceased?",
+          "answer": "Yes, absolutely. Before performing last rites, we make every effort to identify the deceased and locate their family. We work with police, post photos on social media, and check missing persons databases. Only when family cannot be found do we proceed with our services."
+        }
+      ]
+    },
+    {
+      "label": "Volunteering",
+      "faqs": [
+        {
+          "question": "How can I volunteer with Moksha Seva?",
+          "answer": "Visit our Volunteer page and fill out the registration form. We accept volunteers from all walks of life — students, professionals, retirees. No prior experience required. You will receive full training on our processes and protocols."
+        },
+        {
+          "question": "What do volunteers actually do?",
+          "answer": "Volunteers assist in various ways: coordinating with authorities, arranging ritual materials, accompanying our team to ceremonies, counseling support for families, office work, fundraising, awareness campaigns, and more. You can choose your area of involvement based on your availability."
+        },
+        {
+          "question": "Is there a minimum time commitment for volunteers?",
+          "answer": "No fixed minimum, but we request at least 4-6 hours per month. Many of our volunteers contribute more during their free time. We understand everyone has different schedules and we're flexible."
+        },
+        {
+          "question": "Are volunteers covered by insurance?",
+          "answer": "Yes, all active Moksha Seva volunteers are covered under our group personal accident insurance policy for activities conducted during official Moksha Seva duties."
+        }
+      ]
+    },
+    {
+      "label": "Donations",
+      "faqs": [
+        {
+          "question": "Is my donation tax-deductible?",
+          "answer": "Yes. Moksha Seva is registered under Section 80G of the Income Tax Act. All donations are eligible for 50% tax deduction. You will receive an official receipt and 80G certificate for your donation."
+        },
+        {
+          "question": "How are donations used?",
+          "answer": "100% of your donation goes toward our mission. Funds cover ritual materials (wood, flowers, ghee etc.), priest fees, transportation, volunteer training, and authority coordination costs. Our administrative expenses are kept below 10% of total funds."
+        },
+        {
+          "question": "Can I donate in-kind (materials, goods)?",
+          "answer": "Yes! We accept in-kind donations of cremation wood, flowers, ghee, white cloth, and other ritual materials. We also accept donations of vehicles, office supplies, and other operational necessities. Contact us to discuss."
+        },
+        {
+          "question": "Can I set up a recurring donation?",
+          "answer": "Yes. We offer monthly, quarterly, and annual recurring donation options through our online donation portal. Recurring donors receive quarterly impact reports showing how their contributions are being used."
+        }
+      ]
+    },
+    {
+      "label": "Legal & Trust",
+      "faqs": [
+        {
+          "question": "Is Moksha Seva a legally registered NGO?",
+          "answer": "Yes. Moksha Seva is registered under the Societies Registration Act 1860. We hold 80G tax exemption, FCRA registration for foreign contributions, and are recognized by the Uttar Pradesh state government."
+        },
+        {
+          "question": "Are your financials transparent and audited?",
+          "answer": "Yes. Our annual financial statements are audited by a Chartered Accountant and published in our Annual Impact Report. You can request a copy or view our financial summary on the Impact page."
+        }
+      ]
+    }
+  ]
+}

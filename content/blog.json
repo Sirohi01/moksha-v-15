@@ -1,0 +1,82 @@
+{
+  "hero": {
+    "badge": "Blog & Awareness",
+    "title": "Stories, Insights & Awareness",
+    "subtitle": "Learn about Hindu funeral traditions, our field work, and the importance of dignified last rites."
+  },
+  "posts": [
+    {
+      "id": 1,
+      "slug": "significance-of-antim-sanskar",
+      "title": "The Spiritual Significance of Antim Sanskar in Hindu Tradition",
+      "excerpt": "Antim Sanskar is the final of sixteen samskaras in Hindu life. Understanding its significance helps us appreciate why every soul deserves proper last rites...",
+      "author": "Pt. Ramesh Tiwari",
+      "date": "2024-08-15",
+      "category": "Spiritual Awareness",
+      "readTime": "6 min read",
+      "image": "/images/image1.jpg",
+      "tags": ["Antim Sanskar", "Hindu tradition", "Spiritual"]
+    },
+    {
+      "id": 2,
+      "slug": "unclaimed-bodies-india-challenge",
+      "title": "The Silent Crisis: Thousands of Unclaimed Bodies in India Each Year",
+      "excerpt": "Every year, thousands of unclaimed bodies go without proper last rites in India. This silent crisis affects not just the deceased but their families and communities...",
+      "author": "Anita Desai",
+      "date": "2024-07-22",
+      "category": "Awareness",
+      "readTime": "8 min read",
+      "image": "/images/image2.jpg",
+      "tags": ["Unclaimed bodies", "India", "Crisis"]
+    },
+    {
+      "id": 3,
+      "slug": "volunteer-story-priya",
+      "title": "Why I Volunteer: Priya's Story of Transformation",
+      "excerpt": "Priya Nair was a software engineer in Pune when she first heard about Moksha Seva. Today, two years later, she leads an entire district volunteer network...",
+      "author": "Editorial Team",
+      "date": "2024-06-10",
+      "category": "Volunteer Stories",
+      "readTime": "5 min read",
+      "image": "/images/image3.png",
+      "tags": ["Volunteer", "Stories", "Inspiration"]
+    },
+    {
+      "id": 4,
+      "slug": "how-moksha-seva-coordinates",
+      "title": "Behind the Scenes: How Moksha Seva Coordinates with Authorities",
+      "excerpt": "When a body is reported, a complex but compassionate process begins. Our operations team shares an inside look at how we work with police, hospitals, and municipalities...",
+      "author": "Rajiv Mehta",
+      "date": "2024-05-05",
+      "category": "Operations",
+      "readTime": "7 min read",
+      "image": "/images/image111.png",
+      "tags": ["Operations", "Coordination", "Authority"]
+    },
+    {
+      "id": 5,
+      "slug": "daan-and-dharma",
+      "title": "Daan and Dharma: Why Donating for Last Rites is the Highest Karma",
+      "excerpt": "In Hindu philosophy, donating for another person's last rites — someone you don't even know — is considered one of the highest forms of dharmic action...",
+      "author": "Pt. Ramesh Tiwari",
+      "date": "2024-04-18",
+      "category": "Spiritual Awareness",
+      "readTime": "5 min read",
+      "image": "/images/image222.png",
+      "tags": ["Daan", "Dharma", "Donation", "Karma"]
+    },
+    {
+      "id": 6,
+      "slug": "prayagraj-flood-response",
+      "title": "How We Responded to the Prayagraj Floods: 14 Souls in 48 Hours",
+      "excerpt": "When devastating floods hit Prayagraj in 2023, our team mobilized within hours to perform Antim Sanskar for 14 flood victims. Here's how it unfolded...",
+      "author": "Field Team",
+      "date": "2024-03-01",
+      "category": "Field Reports",
+      "readTime": "6 min read",
+      "image": "/images/image1.jpg",
+      "tags": ["Field report", "Floods", "Emergency response"]
+    }
+  ],
+  "categories": ["All", "Spiritual Awareness", "Awareness", "Volunteer Stories", "Operations", "Field Reports"]
+}

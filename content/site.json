@@ -1,0 +1,65 @@
+{
+  "name": "Moksha Seva",
+  "tagline": "Dignity in Departure. Respect for Every Soul.",
+  "description": "Moksha Seva is a humanitarian organization providing dignified Hindu Antim Sanskar (funeral services) for unclaimed or abandoned bodies, ensuring every soul receives respectful last rites.",
+  "logo": {
+    "text": "Moksha Seva",
+    "subtext": "Antim Sanskar Seva",
+    "icon": "🪔"
+  },
+  "contact": {
+    "phone": "+91 1234567890",
+    "email": "info@mokshaseva.org",
+    "address": "Mohan Nagar, Ghaziabad, Uttar Pradesh, India",
+    "mapLink": "https://maps.google.com",
+    "whatsapp": "+911234567890"
+  },
+  "social": {
+    "facebook": "https://facebook.com/mokshaseva",
+    "instagram": "https://instagram.com/mokshaseva",
+    "twitter": "https://twitter.com/mokshaseva",
+    "youtube": "https://youtube.com/@mokshaseva",
+    "linkedin": "https://linkedin.com/company/mokshaseva",
+    "whatsapp": "+911234567890"
+  },
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about" },
+    { "label": "Services", "href": "/services" },
+    { "label": "How It Works", "href": "/how-it-works" },
+    { "label": "Impact", "href": "/impact" },
+    { "label": "Gallery", "href": "/gallery" },
+    { "label": "Volunteer", "href": "/volunteer" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "footerLinks": {
+    "organization": [
+      { "label": "About Us", "href": "/about" },
+      { "label": "Our Team", "href": "/about#team" },
+      { "label": "How It Works", "href": "/how-it-works" },
+      { "label": "Services", "href": "/services" }
+    ],
+    "getInvolved": [
+      { "label": "Volunteer", "href": "/volunteer" },
+      { "label": "Donate", "href": "/donate" },
+      { "label": "Partners", "href": "/partners" }
+    ],
+    "resources": [
+      { "label": "Blog & Awareness", "href": "/blog" },
+      { "label": "FAQ", "href": "/faq" },
+      { "label": "Gallery", "href": "/gallery" },
+      { "label": "Impact Report", "href": "/impact" }
+    ],
+    "legal": [
+      { "label": "Privacy Policy", "href": "/privacy" },
+      { "label": "Terms & Conditions", "href": "/terms" },
+      { "label": "Contact", "href": "/contact" }
+    ]
+  },
+  "seo": {
+    "defaultTitle": "Moksha Seva — Dignity in Departure",
+    "titleTemplate": "%s | Moksha Seva",
+    "defaultDescription": "Moksha Seva provides dignified Hindu Antim Sanskar (funeral services) for unclaimed or abandoned bodies. Every soul deserves a respectful farewell.",
+    "keywords": ["Antim Sanskar", "Hindu funeral services", "unclaimed bodies", "dignified cremation", "NGO India", "Moksha Seva"]
+  }
+}

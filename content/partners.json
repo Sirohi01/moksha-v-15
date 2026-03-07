@@ -1,0 +1,71 @@
+{
+  "hero": {
+    "badge": "Partners & Supporters",
+    "title": "Together We Serve",
+    "subtitle": "We are grateful to our government partners, institutional supporters, and donors who make our mission possible."
+  },
+  "partners": [
+    {
+      "id": 1,
+      "name": "Uttar Pradesh Police",
+      "type": "Government",
+      "description": "Official MoU for unclaimed body referrals across UP districts.",
+      "logo": null
+    },
+    {
+      "id": 2,
+      "name": "Varanasi Municipal Corporation",
+      "type": "Government",
+      "description": "Partnership for cremation ground access and coordination.",
+      "logo": null
+    },
+    {
+      "id": 3,
+      "name": "AIIMS Varanasi",
+      "type": "Healthcare",
+      "description": "Referral partner for unidentified bodies from the hospital mortuary.",
+      "logo": null
+    },
+    {
+      "id": 4,
+      "name": "Indian Railways Welfare Fund",
+      "type": "Government",
+      "description": "Coordination for bodies found on railway premises.",
+      "logo": null
+    },
+    {
+      "id": 5,
+      "name": "Tata Community Fund",
+      "type": "Corporate",
+      "description": "CSR partner providing annual operational funding.",
+      "logo": null
+    },
+    {
+      "id": 6,
+      "name": "Infosys Foundation",
+      "type": "Corporate",
+      "description": "Technology and operational support partnership.",
+      "logo": null
+    },
+    {
+      "id": 7,
+      "name": "Vishwa Hindu Parishad",
+      "type": "Religious Organization",
+      "description": "Collaboration for priest training and ritual support.",
+      "logo": null
+    },
+    {
+      "id": 8,
+      "name": "GiveIndia",
+      "type": "Donation Platform",
+      "description": "Listed NGO on India's largest donation platform.",
+      "logo": null
+    }
+  ],
+  "partnerTypes": ["Government", "Healthcare", "Corporate", "Religious Organization", "Donation Platform"],
+  "becomePartner": {
+    "title": "Partner With Us",
+    "description": "If your organization wants to support our mission through CSR funding, referrals, or operational collaboration, we'd love to hear from you.",
+    "cta": { "label": "Contact for Partnership", "href": "/contact" }
+  }
+}

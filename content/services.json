@@ -1,0 +1,83 @@
+{
+  "hero": {
+    "badge": "Our Services",
+    "title": "Complete Antim Sanskar Services",
+    "subtitle": "End-to-end funeral coordination ensuring dignified Hindu last rites for every unclaimed soul."
+  },
+  "services": [
+    {
+      "id": "funeral",
+      "icon": "🔥",
+      "title": "Hindu Antim Sanskar",
+      "shortDesc": "Complete traditional Hindu cremation rituals",
+      "fullDesc": "We perform complete Hindu Antim Sanskar rituals following traditional Vedic practices. Our trained priests conduct all required rites including Antyesti, Dah Sanskar, and Asthi Visarjan with full reverence and respect.",
+      "includes": [
+        "Priest arrangement and coordination",
+        "Panch-tattva ritual preparation",
+        "Dah Sanskar (cremation ceremony)",
+        "Asthi Visarjan coordination",
+        "Pind Daan post-rites",
+        "Documentation of ceremony"
+      ],
+      "image": "/images/image1.jpg"
+    },
+    {
+      "id": "materials",
+      "icon": "🪷",
+      "title": "Ritual Materials Arrangement",
+      "shortDesc": "All sacred items for a complete ceremony",
+      "fullDesc": "We arrange all required ritual materials — sacred flowers, tulsi, sesame seeds, ghee, sandalwood, white cloth, and cremation wood — ensuring nothing is missed from the traditional requirements.",
+      "includes": [
+        "Cremation wood (Chandan and Mango wood)",
+        "Sacred flowers and garlands",
+        "Ghee, sesame, and ritual oils",
+        "White shroud and sacred cloth",
+        "Earthen pots and ritual vessels",
+        "Tulsi, tulsi leaves, and sacred herbs"
+      ],
+      "image": "/images/image2.jpg"
+    },
+    {
+      "id": "authority",
+      "icon": "📋",
+      "title": "Authority Coordination",
+      "shortDesc": "Seamless liaison with government bodies",
+      "fullDesc": "Our experienced team handles all legal and administrative formalities — working with police departments, hospitals, mortuaries, and municipal authorities to ensure smooth handling of all documentation.",
+      "includes": [
+        "Police & mortuary coordination",
+        "Death certificate assistance",
+        "Post-mortem follow-up",
+        "Family notification attempts",
+        "Municipal corporation clearance",
+        "Hospital discharge documentation"
+      ],
+      "image": "/images/image3.png"
+    },
+    {
+      "id": "volunteer",
+      "icon": "👥",
+      "title": "24/7 Volunteer Response",
+      "shortDesc": "Trained volunteers available round the clock",
+      "fullDesc": "Our network of 800+ trained volunteers is available 24 hours a day, 7 days a week across 24+ cities. When a case is reported, our nearest volunteer team responds within hours.",
+      "includes": [
+        "Round-the-clock availability",
+        "Trained in ritual protocols",
+        "Coordination with local priests",
+        "Transportation and logistics",
+        "Post-ceremony cleanup",
+        "Family counseling support"
+      ],
+      "image": "/images/image111.png"
+    }
+  ],
+  "howToReport": {
+    "title": "How to Report an Unclaimed Body",
+    "steps": [
+      "Call our 24/7 helpline: +91 98765 43210",
+      "Provide location and basic information",
+      "Our team will coordinate with local authorities",
+      "We will be on-site within hours"
+    ],
+    "helpline": "+91 98765 43210"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "hero": {
+    "badge": "Contact Us",
+    "title": "We're Here to Help",
+    "subtitle": "Reach out to report an unclaimed body, volunteer, donate, or simply learn more about our mission."
+  },
+  "emergency": {
+    "title": "24/7 Emergency Helpline",
+    "subtitle": "To report an unclaimed body, call immediately:",
+    "phone": "+91 98765 43210",
+    "whatsapp": "+91 98765 43210"
+  },
+  "offices": [
+    {
+      "city": "Varanasi (HQ)",
+      "address": "123, Seva Marg, Sigra, Varanasi, UP - 221001",
+      "phone": "+91 98765 43210",
+      "email": "varanasi@mokshaseva.org",
+      "hours": "Mon–Sat, 9AM–6PM (Emergency: 24/7)"
+    },
+    {
+      "city": "Lucknow",
+      "address": "45, Mahanagar Colony, Lucknow, UP - 226006",
+      "phone": "+91 98765 43211",
+      "email": "lucknow@mokshaseva.org",
+      "hours": "Mon–Sat, 9AM–6PM"
+    },
+    {
+      "city": "Allahabad",
+      "address": "78, Kumbh Marg, Prayagraj, UP - 211001",
+      "phone": "+91 98765 43212",
+      "email": "prayagraj@mokshaseva.org",
+      "hours": "Mon–Sat, 9AM–6PM"
+    }
+  ],
+  "form": {
+    "title": "Send Us a Message",
+    "fields": [
+      { "name": "name", "label": "Full Name", "type": "text", "required": true },
+      { "name": "email", "label": "Email Address", "type": "email", "required": true },
+      { "name": "phone", "label": "Phone Number", "type": "tel", "required": false },
+      { "name": "purpose", "label": "Purpose", "type": "select", "required": true,
+        "options": ["Report Unclaimed Body", "Volunteer Inquiry", "Donation Query", "Partnership", "Media Inquiry", "General Query"]
+      },
+      { "name": "message", "label": "Message", "type": "textarea", "required": true }
+    ],
+    "submitLabel": "Send Message"
+  }
+}
